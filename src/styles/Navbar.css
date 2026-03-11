@@ -1,0 +1,128 @@
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:12px 25px;
+background:linear-gradient(90deg,#ff512f,#dd2476);
+color:white;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* LOGO */
+
+.navbar-brand{
+font-size:1.5rem;
+font-weight:bold;
+color:white;
+text-decoration:none;
+}
+
+/* NAV LINKS */
+
+.navbar-links{
+display:flex;
+align-items:center;
+gap:18px;
+list-style:none;
+margin:0;
+padding:0;
+}
+
+/* LINKS */
+
+.navbar-links a{
+text-decoration:none;
+color:white;
+font-weight:500;
+padding:6px 10px;
+border-radius:6px;
+transition:0.3s;
+}
+
+/* HOVER */
+
+.navbar-links a:hover{
+background:white;
+color:#ff512f;
+}
+
+/* ACTIVE */
+
+.navbar-links a.active{
+background:white;
+color:#ff512f;
+}
+
+/* USERNAME */
+
+.username{
+font-size:0.9rem;
+color:#f1f1f1;
+}
+
+/* LOGOUT */
+
+.btn-logout{
+background:white;
+color:#ff512f;
+border:none;
+padding:6px 12px;
+border-radius:6px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.btn-logout:hover{
+background:#ffe0e0;
+}
+
+/* HAMBURGER */
+
+.hamburger{
+display:none;
+font-size:24px;
+background:none;
+border:none;
+color:white;
+cursor:pointer;
+}
+
+/* MOBILE */
+
+@media (max-width:900px){
+
+.hamburger{
+display:block;
+}
+
+.navbar-links{
+position:absolute;
+top:60px;
+right:0;
+background:white;
+flex-direction:column;
+width:220px;
+padding:20px;
+display:none;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.navbar-links.open{
+display:flex;
+}
+
+.navbar-links a{
+color:#333;
+}
+
+.btn-logout{
+background:#ff512f;
+color:white;
+}
+
+}

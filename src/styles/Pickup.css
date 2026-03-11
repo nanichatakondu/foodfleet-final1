@@ -1,0 +1,367 @@
+/* =================================
+RESET (ISOLATED)
+================================= */
+
+.pickup-page,
+.pickup-page *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+
+/* =================================
+BACKGROUND
+================================= */
+
+.pickup-page{
+
+min-height:100vh;
+
+padding:60px 40px;
+
+background:
+linear-gradient(135deg,#020617,#020b2e,#001f3f,#000814);
+
+color:white;
+
+}
+
+
+/* =================================
+HEADER
+================================= */
+
+.pickup-header{
+
+text-align:center;
+
+padding:35px;
+
+border-radius:16px;
+
+margin-bottom:45px;
+
+background:linear-gradient(135deg,#ff512f,#ff7a18);
+
+box-shadow:0 10px 30px rgba(0,0,0,0.6);
+
+}
+
+.pickup-header h1{
+
+font-size:2.4rem;
+
+margin-bottom:6px;
+
+font-weight:700;
+
+}
+
+.pickup-header p{
+
+opacity:.9;
+
+font-size:.95rem;
+
+}
+
+
+/* =================================
+DRIVER STATS
+================================= */
+
+.driver-stats{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:25px;
+
+margin-bottom:40px;
+
+}
+
+.stat-card{
+
+padding:25px;
+
+border-radius:14px;
+
+background:rgba(255,255,255,0.06);
+
+backdrop-filter:blur(12px);
+
+border:1px solid rgba(255,255,255,0.08);
+
+box-shadow:0 10px 25px rgba(0,0,0,0.6);
+
+text-align:center;
+
+transition:0.25s;
+
+}
+
+.stat-card:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 14px 35px rgba(0,0,0,0.7);
+
+}
+
+.stat-card h3{
+
+margin-bottom:8px;
+
+font-size:1rem;
+
+opacity:.9;
+
+}
+
+.stat-card p{
+
+font-size:1.7rem;
+
+font-weight:700;
+
+}
+
+
+/* =================================
+PICKUP GRID
+================================= */
+
+.pickup-container{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+gap:28px;
+
+max-height:520px;
+
+overflow-y:auto;
+
+padding-right:10px;
+
+}
+
+
+/* =================================
+PICKUP CARD
+================================= */
+
+.pickup-card{
+
+padding:24px;
+
+border-radius:14px;
+
+background:rgba(255,255,255,0.06);
+
+backdrop-filter:blur(14px);
+
+border:1px solid rgba(255,255,255,0.08);
+
+box-shadow:0 10px 30px rgba(0,0,0,0.6);
+
+transition:0.25s;
+
+}
+
+.pickup-card:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 15px 40px rgba(0,0,0,0.75);
+
+}
+
+
+/* =================================
+CARD TOP
+================================= */
+
+.pickup-top{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:10px;
+
+}
+
+.pickup-top h3{
+
+font-size:1.05rem;
+
+font-weight:600;
+
+}
+
+
+/* =================================
+TIME BADGE
+================================= */
+
+.time-badge{
+
+background:rgba(0,200,120,0.15);
+
+border:1px solid rgba(0,200,120,0.4);
+
+padding:4px 10px;
+
+border-radius:20px;
+
+font-size:.75rem;
+
+font-weight:600;
+
+color:#00e676;
+
+}
+
+
+/* =================================
+ORDER DETAILS
+================================= */
+
+.pickup-card p{
+
+font-size:.9rem;
+
+margin:4px 0;
+
+opacity:.9;
+
+}
+
+
+/* =================================
+BUTTONS
+================================= */
+
+.pickup-actions{
+
+margin-top:15px;
+
+display:flex;
+
+gap:10px;
+
+}
+
+.accept-btn{
+
+flex:1;
+
+padding:10px;
+
+border:none;
+
+border-radius:8px;
+
+background:linear-gradient(135deg,#ff512f,#ff7a18);
+
+color:white;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:0.25s;
+
+}
+
+.accept-btn:hover{
+
+transform:translateY(-2px);
+
+opacity:.9;
+
+}
+
+.map-btn{
+
+flex:1;
+
+padding:10px;
+
+border:none;
+
+border-radius:8px;
+
+background:linear-gradient(135deg,#00c853,#43cea2);
+
+color:white;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:0.25s;
+
+}
+
+.map-btn:hover{
+
+transform:translateY(-2px);
+
+opacity:.9;
+
+}
+
+
+/* =================================
+SCROLLBAR
+================================= */
+
+.pickup-container::-webkit-scrollbar{
+
+width:6px;
+
+}
+
+.pickup-container::-webkit-scrollbar-thumb{
+
+background:rgba(255,255,255,0.2);
+
+border-radius:10px;
+
+}
+
+
+/* =================================
+RESPONSIVE
+================================= */
+
+@media(max-width:768px){
+
+.pickup-page{
+
+padding:40px 20px;
+
+}
+
+.pickup-header h1{
+
+font-size:2rem;
+
+}
+
+.pickup-container{
+
+grid-template-columns:1fr;
+
+}
+
+}

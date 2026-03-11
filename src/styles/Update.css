@@ -1,0 +1,308 @@
+/* ================================
+RESET
+================================ */
+
+.update-page,
+.update-page *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+
+/* ================================
+PAGE BACKGROUND
+================================ */
+
+.update-page{
+
+min-height:100vh;
+
+padding:60px 40px;
+
+background:
+linear-gradient(135deg,#020617,#020b2e,#001f3f,#000814);
+
+color:white;
+
+}
+
+
+/* ================================
+HEADER
+================================ */
+
+.update-header{
+
+text-align:center;
+
+margin-bottom:50px;
+
+padding:35px;
+
+border-radius:16px;
+
+background:linear-gradient(135deg,#ff512f,#ff7a18);
+
+box-shadow:0 10px 30px rgba(0,0,0,0.6);
+
+}
+
+.update-header h1{
+
+font-size:2.4rem;
+
+margin-bottom:5px;
+
+font-weight:700;
+
+}
+
+.update-header p{
+
+opacity:.9;
+
+}
+
+
+/* ================================
+SUMMARY CARDS
+================================ */
+
+.driver-summary{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:25px;
+
+margin-bottom:40px;
+
+}
+
+.summary-card{
+
+padding:25px;
+
+border-radius:14px;
+
+background:rgba(255,255,255,0.05);
+
+backdrop-filter:blur(10px);
+
+border:1px solid rgba(255,255,255,0.08);
+
+box-shadow:0 8px 25px rgba(0,0,0,0.5);
+
+text-align:center;
+
+transition:0.3s;
+
+}
+
+.summary-card:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 12px 35px rgba(0,0,0,0.7);
+
+}
+
+.summary-card h3{
+
+font-size:1rem;
+
+margin-bottom:8px;
+
+opacity:.9;
+
+}
+
+.summary-card p{
+
+font-size:1.8rem;
+
+font-weight:700;
+
+}
+
+
+/* ================================
+ORDER GRID
+================================ */
+
+.update-container{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+gap:30px;
+
+}
+
+
+/* ================================
+ORDER CARD
+================================ */
+
+.update-card{
+
+padding:25px;
+
+border-radius:14px;
+
+background:rgba(255,255,255,0.06);
+
+backdrop-filter:blur(12px);
+
+border:1px solid rgba(255,255,255,0.08);
+
+box-shadow:0 10px 30px rgba(0,0,0,0.6);
+
+transition:0.3s;
+
+}
+
+.update-card:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 15px 40px rgba(0,0,0,0.8);
+
+}
+
+
+/* ================================
+CARD TOP
+================================ */
+
+.update-top{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:10px;
+
+}
+
+.update-top h3{
+
+font-size:1.1rem;
+
+font-weight:600;
+
+}
+
+
+/* ================================
+STATUS BADGE
+================================ */
+
+.status{
+
+padding:6px 12px;
+
+border-radius:20px;
+
+font-size:.75rem;
+
+font-weight:600;
+
+background:rgba(255,255,255,0.1);
+
+border:1px solid rgba(255,255,255,0.2);
+
+}
+
+
+/* ================================
+ORDER DETAILS
+================================ */
+
+.update-card p{
+
+margin:4px 0;
+
+font-size:.9rem;
+
+opacity:.9;
+
+}
+
+
+/* ================================
+ACTION BUTTONS
+================================ */
+
+.update-actions{
+
+margin-top:15px;
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:10px;
+
+}
+
+.update-actions button{
+
+padding:10px;
+
+border:none;
+
+border-radius:8px;
+
+background:linear-gradient(135deg,#ff512f,#ff7a18);
+
+color:white;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:0.25s;
+
+}
+
+.update-actions button:hover{
+
+background:linear-gradient(135deg,#ff7a18,#ff512f);
+
+transform:translateY(-2px);
+
+}
+
+
+/* ================================
+RESPONSIVE
+================================ */
+
+@media(max-width:768px){
+
+.update-page{
+
+padding:40px 20px;
+
+}
+
+.update-header h1{
+
+font-size:2rem;
+
+}
+
+.update-container{
+
+grid-template-columns:1fr;
+
+}
+
+}

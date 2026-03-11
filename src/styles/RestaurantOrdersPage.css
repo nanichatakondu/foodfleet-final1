@@ -1,0 +1,217 @@
+/* PAGE BACKGROUND */
+
+.page-container{
+  min-height:100vh;
+  padding:40px;
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+
+  font-family:"Poppins",sans-serif;
+
+  background: linear-gradient(
+    135deg,
+    #020024 0%,
+    #090979 40%,
+    #001f3f 70%,
+    #000814 100%
+  );
+}
+
+
+
+/* HEADER */
+
+.page-header{
+  text-align:center;
+  margin-bottom:30px;
+  color:#0a2540;
+}
+
+.page-header h1{
+  font-size:34px;
+  font-weight:700;
+}
+
+.page-header p{
+  font-size:15px;
+  opacity:0.85;
+}
+
+
+
+/* TABLE CONTAINER */
+
+.orders-table-wrapper{
+
+  width:100%;
+  max-width:1100px;
+
+  padding:25px;
+
+  border-radius:14px;
+
+  background:skyblue;
+
+  box-shadow:
+  0 18px 40px rgba(0,0,0,0.6);
+
+  transition:transform .3s ease;
+}
+
+.orders-table-wrapper:hover{
+  transform:translateY(-6px) scale(1.01);
+}
+
+
+
+/* TABLE */
+
+.orders-table{
+  width:100%;
+  border-collapse:collapse;
+  color:#082032;
+}
+
+
+
+/* TABLE HEADER */
+
+.orders-table thead{
+  background:#6fd3ff;
+}
+
+.orders-table th{
+  padding:14px;
+  text-align:left;
+  font-weight:600;
+}
+
+
+
+/* TABLE ROWS */
+
+.orders-table td{
+  padding:14px;
+  border-bottom:1px solid #4bb8e6;
+}
+
+
+
+/* ROW HOVER EFFECT */
+
+.orders-table tbody tr{
+  transition:all .25s ease;
+}
+
+.orders-table tbody tr:hover{
+  background:#7dd8ff;
+  transform:scale(1.01);
+}
+
+
+
+/* ORDER ITEM TAG */
+
+.order-item-tag{
+
+  padding:4px 8px;
+  border-radius:6px;
+
+  font-size:12px;
+
+  background:#0096d6;
+
+  color:#062c43;
+}
+
+
+
+/* STATUS BADGE */
+
+.status-badge{
+  padding:5px 10px;
+  border-radius:8px;
+  font-size:12px;
+  font-weight:600;
+  text-transform:capitalize;
+}
+
+
+
+/* STATUS COLORS */
+
+.status-badge.placed{
+  background:#7f5af0;
+  color:#1a1a2e;
+}
+
+.status-badge.confirmed{
+  background:#3aa6ff;
+  color:#062c43;
+}
+
+.status-badge.preparing{
+  background:#ff9f43;
+  color:#1a1a2e;
+}
+
+.status-badge.out-for-delivery{
+  background:#00b894;
+  color:#062c43;
+}
+
+.status-badge.delivered{
+  background:#2ecc71;
+  color:#062c43;
+}
+
+
+
+/* BUTTONS */
+
+.status-btn{
+
+  border:none;
+  padding:7px 12px;
+  margin-right:5px;
+
+  border-radius:8px;
+
+  font-size:12px;
+  font-weight:600;
+
+  cursor:pointer;
+
+  color:#062c43;
+
+  transition:all .25s ease;
+
+  box-shadow:0 5px 12px rgba(0,0,0,0.5);
+}
+
+
+
+/* BUTTON COLORS */
+
+.status-btn.confirm{
+  background:#4dabff;
+}
+
+.status-btn.preparing{
+  background:#ffb347;
+}
+
+.status-btn.out-for-delivery{
+  background:#00c896;
+}
+
+
+
+/* BUTTON HOVER */
+
+.status-btn:hover{
+  transform:translateY(-2px) scale(1.05);
+  box-shadow:0 8px 20px rgba(0,0,0,0.7);
+}

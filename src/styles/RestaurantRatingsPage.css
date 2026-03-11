@@ -1,0 +1,339 @@
+/* PAGE BACKGROUND */
+
+.ratings-page{
+
+  min-height:200vh;
+  padding:40px;
+
+  font-family:"Poppins",sans-serif;
+
+  background:linear-gradient(
+    135deg,
+    #020024 0%,
+    #090979 40%,
+    #001f3f 70%,
+    #000814 100%
+  );
+
+}
+
+
+
+/* HEADER */
+
+.ratings-header{
+
+  text-align:center;
+  margin-bottom:45px;
+
+}
+
+.ratings-header h1{
+
+  font-size:38px;
+  font-weight:700;
+
+  background:linear-gradient(
+    90deg,
+    #ff7a18,
+    #ffb347,
+    #00c6ff,
+    #0072ff,
+    #43e97b
+  );
+
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+
+}
+
+.ratings-header p{
+
+  font-size:16px;
+
+  background:linear-gradient(
+    90deg,
+    #00f2fe,
+    #4facfe,
+    #43e97b
+  );
+
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+
+}
+
+
+
+/* OVERVIEW SECTION */
+
+.ratings-overview{
+
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+
+  gap:22px;
+  margin-bottom:45px;
+
+}
+
+
+
+/* OVERVIEW BOX */
+
+.rating-box{
+
+  padding:28px;
+  border-radius:14px;
+
+  background:linear-gradient(
+    135deg,
+    #ff7a18,
+    #ffb347,
+    #43e97b
+  );
+
+  text-align:center;
+
+  color:#041e42;
+
+  box-shadow:
+  0 12px 30px rgba(0,0,0,0.6);
+
+  transition:all .35s ease;
+
+}
+
+
+
+/* 3D HOVER */
+
+.rating-box:hover{
+
+  transform:translateY(-10px) scale(1.05);
+
+  box-shadow:
+  0 18px 40px rgba(0,0,0,0.7);
+
+}
+
+
+
+/* ANALYTICS CARD */
+
+.rating-analytics{
+
+  padding:30px;
+  border-radius:14px;
+
+  background:linear-gradient(
+    135deg,
+    #00c6ff,
+    #0072ff,
+    #4facfe
+  );
+
+  margin-bottom:45px;
+
+  box-shadow:
+  0 12px 30px rgba(0,0,0,0.6);
+
+}
+
+
+
+/* RATING ROW */
+
+.rating-row{
+
+  display:flex;
+  align-items:center;
+
+  gap:15px;
+  margin:12px 0;
+
+}
+
+
+
+/* BAR BACKGROUND */
+
+.bar{
+
+  flex:1;
+  height:12px;
+
+  background:#0a2540;
+
+  border-radius:8px;
+
+}
+
+
+
+/* BAR FILL */
+
+.bar span{
+
+  display:block;
+  height:100%;
+
+  background:linear-gradient(
+    90deg,
+    #ff512f,
+    #f09819
+  );
+
+  border-radius:8px;
+
+}
+
+
+
+/* REVIEWS SECTION */
+
+.reviews-section{
+
+  margin-bottom:45px;
+
+}
+
+
+
+.reviews-grid{
+
+  display:grid;
+
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+  gap:22px;
+
+}
+
+
+
+/* REVIEW CARD */
+
+.review-card{
+
+  padding:22px;
+  border-radius:14px;
+
+  background:linear-gradient(
+    135deg,
+    #43e97b,
+    #38f9d7,
+    #00c6ff
+  );
+
+  color:#021b3a;
+
+  box-shadow:
+  0 12px 30px rgba(0,0,0,0.6);
+
+  transition:all .35s ease;
+
+}
+
+
+
+/* REVIEW CARD HOVER */
+
+.review-card:hover{
+
+  transform:translateY(-10px) scale(1.04);
+
+  box-shadow:
+  0 18px 45px rgba(0,0,0,0.7);
+
+}
+
+
+
+.review-item{
+
+  font-weight:600;
+
+}
+
+
+
+.review-rating{
+
+  margin:8px 0;
+  font-size:18px;
+
+}
+
+
+
+.review-text{
+
+  font-size:14px;
+
+}
+
+
+
+/* FEEDBACK SECTION */
+
+.feedback-section{
+
+  margin-top:50px;
+
+}
+
+
+
+/* FEEDBACK GRID */
+
+.feedback-cards{
+
+  display:grid;
+
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+
+  gap:22px;
+
+}
+
+
+
+/* FEEDBACK CARD */
+
+.feedback-card{
+
+  padding:28px;
+
+  border-radius:14px;
+
+  text-align:center;
+
+  background:linear-gradient(
+    135deg,
+    #ff512f,
+    #dd2476,
+    #ff7a18
+  );
+
+  color:#021b3a;
+
+  box-shadow:
+  0 12px 30px rgba(0,0,0,0.6);
+
+  transition:all .35s ease;
+
+}
+
+
+
+/* FEEDBACK HOVER */
+
+.feedback-card:hover{
+
+  transform:translateY(-10px) scale(1.05);
+
+  box-shadow:
+  0 18px 45px rgba(0,0,0,0.7);
+
+}

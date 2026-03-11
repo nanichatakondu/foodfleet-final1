@@ -1,0 +1,303 @@
+.earnings-page,
+.earnings-page *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+
+/* PAGE BACKGROUND */
+
+.earnings-page{
+
+min-height:100vh;
+
+padding:60px 40px;
+
+background:
+linear-gradient(135deg,#020617,#020b2e,#001f3f,#000814);
+
+color:white;
+
+}
+
+
+/* HEADER */
+
+.earnings-header{
+
+text-align:center;
+
+padding:35px;
+
+border-radius:14px;
+
+margin-bottom:40px;
+
+background:linear-gradient(135deg,#2563eb,#6366f1);
+
+box-shadow:0 10px 30px rgba(0,0,0,0.6);
+
+}
+
+.earnings-header h1{
+
+font-size:2.3rem;
+
+margin-bottom:6px;
+
+}
+
+.earnings-header p{
+
+opacity:.9;
+
+}
+
+
+/* SUMMARY CARDS */
+
+.earnings-summary{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:25px;
+
+margin-bottom:40px;
+
+}
+
+.earn-card{
+
+padding:25px;
+
+border-radius:14px;
+
+background:rgba(255,255,255,0.06);
+
+backdrop-filter:blur(12px);
+
+border:1px solid rgba(255,255,255,0.08);
+
+box-shadow:0 10px 25px rgba(0,0,0,0.6);
+
+text-align:center;
+
+transition:0.25s;
+
+}
+
+.earn-card:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 15px 35px rgba(0,0,0,0.7);
+
+}
+
+.earn-card h3{
+
+margin-bottom:8px;
+
+font-size:1rem;
+
+}
+
+.earn-card p{
+
+font-size:1.8rem;
+
+font-weight:700;
+
+color:#60a5fa;
+
+}
+
+
+/* PERFORMANCE */
+
+.performance-section{
+
+margin-bottom:40px;
+
+}
+
+.performance-section h2{
+
+margin-bottom:20px;
+
+font-size:1.4rem;
+
+}
+
+.performance-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+
+gap:20px;
+
+}
+
+.perf-box{
+
+padding:20px;
+
+border-radius:12px;
+
+background:rgba(255,255,255,0.05);
+
+backdrop-filter:blur(10px);
+
+border:1px solid rgba(255,255,255,0.08);
+
+box-shadow:0 8px 20px rgba(0,0,0,0.6);
+
+text-align:center;
+
+transition:0.25s;
+
+}
+
+.perf-box:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 12px 30px rgba(0,0,0,0.7);
+
+}
+
+.perf-box h4{
+
+margin-bottom:6px;
+
+}
+
+.perf-box p{
+
+font-size:1.4rem;
+
+font-weight:600;
+
+}
+
+
+/* HISTORY SECTION */
+
+.earnings-history h2{
+
+margin-bottom:20px;
+
+font-size:1.4rem;
+
+}
+
+.history-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+gap:25px;
+
+}
+
+.history-card{
+
+padding:20px;
+
+border-radius:12px;
+
+background:rgba(255,255,255,0.05);
+
+backdrop-filter:blur(12px);
+
+border:1px solid rgba(255,255,255,0.08);
+
+box-shadow:0 10px 30px rgba(0,0,0,0.6);
+
+transition:0.25s;
+
+}
+
+.history-card:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 15px 40px rgba(0,0,0,0.7);
+
+}
+
+.history-top{
+
+display:flex;
+
+justify-content:space-between;
+
+margin-bottom:10px;
+
+}
+
+.earn-amount{
+
+color:#22c55e;
+
+font-weight:700;
+
+}
+
+
+/* BUTTON */
+
+.details-btn{
+
+margin-top:10px;
+
+padding:8px 12px;
+
+border:none;
+
+border-radius:8px;
+
+background:linear-gradient(135deg,#6366f1,#22c55e);
+
+color:white;
+
+font-size:.8rem;
+
+cursor:pointer;
+
+transition:0.2s;
+
+}
+
+.details-btn:hover{
+
+transform:translateY(-2px);
+
+opacity:.9;
+
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.earnings-page{
+
+padding:40px 20px;
+
+}
+
+.history-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}

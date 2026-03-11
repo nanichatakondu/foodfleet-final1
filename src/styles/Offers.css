@@ -1,0 +1,481 @@
+/* =================================
+PAGE BACKGROUND
+================================= */
+
+.offers-page{
+
+padding:40px;
+font-family:"Poppins",sans-serif;
+
+background:linear-gradient(
+135deg,
+#020024,
+#090979,
+#001f3f,
+#000814
+);
+
+color:white;
+min-height:100vh;
+
+}
+
+
+/* =================================
+HERO SECTION
+================================= */
+
+.offers-hero{
+
+position:relative;
+
+width:100%;
+height:360px;
+
+border-radius:25px;
+
+overflow:hidden;
+
+margin-bottom:60px;
+
+box-shadow:0 30px 70px rgba(0,0,0,0.9);
+
+}
+
+
+/* HERO IMAGE */
+
+.offers-hero img{
+
+position:absolute;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+
+filter:brightness(0.6);
+
+z-index:1;
+
+}
+
+
+/* =================================
+HERO TEXT CONTENT
+================================= */
+
+.hero-content{
+
+position:absolute;
+
+top:50%;
+left:50%;
+
+transform:translate(-50%,-50%);
+
+text-align:center;
+
+width:100%;
+
+padding:0 20px;
+
+z-index:3;
+
+}
+
+
+/* =================================
+3D HERO TITLE
+================================= */
+
+.hero-content h1{
+
+font-size:3.8rem;
+
+font-weight:800;
+
+letter-spacing:2px;
+
+background:linear-gradient(
+90deg,
+#FFD700,
+#ff512f,
+#ff00cc,
+#00e5ff
+);
+
+background-size:400%;
+
+-webkit-background-clip:text;
+
+-webkit-text-fill-color:transparent;
+
+animation:textGradient 6s linear infinite;
+
+text-shadow:
+0 5px 12px rgba(0,0,0,0.7),
+0 15px 35px rgba(0,0,0,0.9);
+
+}
+
+
+/* GRADIENT ANIMATION */
+
+@keyframes textGradient{
+
+0%{background-position:0%}
+
+100%{background-position:400%}
+
+}
+
+
+/* HERO SUBTITLE */
+
+.hero-content p{
+
+margin-top:10px;
+
+font-size:1.1rem;
+
+color:#f1f5f9;
+
+text-shadow:0 5px 15px rgba(0,0,0,0.9);
+
+}
+
+
+/* HERO BUTTON */
+
+.hero-btn{
+
+margin-top:15px;
+
+padding:10px 26px;
+
+border:none;
+
+border-radius:30px;
+
+background:linear-gradient(
+135deg,
+#ff512f,
+#dd2476
+);
+
+color:white;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.3s;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.6);
+
+}
+
+.hero-btn:hover{
+
+transform:scale(1.1);
+
+box-shadow:0 15px 40px rgba(255,80,50,0.8);
+
+}
+
+
+/* =================================
+SECTION TITLES
+================================= */
+
+.offers-title{
+
+text-align:center;
+
+font-size:2rem;
+
+margin:40px 0 30px;
+
+color:#ffb347;
+
+}
+
+
+/* =================================
+COUPONS GRID
+================================= */
+
+.offers-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:25px;
+
+margin-bottom:60px;
+
+}
+
+
+/* =================================
+COUPON CARD
+================================= */
+
+.offer-card{
+
+border-radius:20px;
+
+overflow:hidden;
+
+background:linear-gradient(
+135deg,
+#ff9966,
+#ff5e62,
+#f09819,
+#43cea2,
+#185a9d
+);
+
+background-size:400% 400%;
+
+animation:gradientMove 10s ease infinite;
+
+box-shadow:0 20px 60px rgba(0,0,0,0.8);
+
+transition:.4s;
+
+}
+
+.offer-card:hover{
+
+transform:translateY(-12px) scale(1.05);
+
+}
+
+.offer-card img{
+
+width:100%;
+height:170px;
+
+object-fit:cover;
+
+}
+
+.offer-content{
+
+padding:20px;
+
+text-align:center;
+
+color:#020617;
+
+}
+
+.coupon-box{
+
+margin-top:10px;
+
+display:inline-block;
+
+padding:7px 16px;
+
+border-radius:25px;
+
+background:black;
+
+color:#FFD700;
+
+font-weight:bold;
+
+}
+
+
+/* =================================
+FEATURED DEALS
+================================= */
+
+.featured-grid{
+
+display:flex;
+
+gap:25px;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+margin-bottom:60px;
+
+}
+
+.featured-card{
+
+width:260px;
+
+border-radius:18px;
+
+overflow:hidden;
+
+background:linear-gradient(
+135deg,
+#ff512f,
+#f09819
+);
+
+box-shadow:0 20px 40px rgba(0,0,0,0.8);
+
+transition:.4s;
+
+}
+
+.featured-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.featured-card img{
+
+width:100%;
+height:160px;
+
+object-fit:cover;
+
+}
+
+.featured-info{
+
+padding:15px;
+
+text-align:center;
+
+}
+
+
+/* =================================
+FEATURE BOXES
+================================= */
+
+.features-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:25px;
+
+margin-bottom:60px;
+
+}
+
+.feature-box{
+
+padding:30px;
+
+border-radius:20px;
+
+background:linear-gradient(
+135deg,
+#1e293b,
+#334155
+);
+
+box-shadow:0 15px 40px rgba(0,0,0,0.8);
+
+transition:.4s;
+
+text-align:center;
+
+}
+
+.feature-box:hover{
+
+transform:translateY(-8px) scale(1.03);
+
+}
+
+
+/* =================================
+APP PROMOTION
+================================= */
+
+.app-promo{
+
+text-align:center;
+
+padding:45px;
+
+border-radius:22px;
+
+background:linear-gradient(
+135deg,
+#ff512f,
+#dd2476
+);
+
+box-shadow:0 25px 60px rgba(0,0,0,0.9);
+
+}
+
+.promo-btn{
+
+margin-top:15px;
+
+padding:12px 30px;
+
+border:none;
+
+border-radius:30px;
+
+background:black;
+
+color:white;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.promo-btn:hover{
+
+transform:scale(1.1);
+
+}
+
+
+/* =================================
+GRADIENT ANIMATION
+================================= */
+
+@keyframes gradientMove{
+
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+
+}
+
+
+/* =================================
+RESPONSIVE
+================================= */
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:2.2rem;
+}
+
+.hero-content p{
+font-size:0.95rem;
+}
+
+}
