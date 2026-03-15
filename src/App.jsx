@@ -98,7 +98,7 @@ isLoggedIn ? <Navigate to={getHomeRedirect()} /> : <RegisterPage />
 />
 
 
-{/* CUSTOMER ROUTES */}
+{/* CUSTOMER */}
 
 <Route
 path="/restaurants"
@@ -141,7 +141,7 @@ element={
 <Route path="/profile" element={<ProfilePage />} />
 
 
-{/* RESTAURANT ROUTES */}
+{/* RESTAURANT */}
 
 <Route
 path="/restaurant-dashboard"
@@ -207,7 +207,7 @@ element={
 />
 
 
-{/* DRIVER ROUTES */}
+{/* DRIVER */}
 
 <Route
 path="/deliveries"
@@ -286,6 +286,35 @@ element={
 
 
 /* ==============================
+APP LAYOUT
+============================== */
+
+const AppLayout = () => {
+
+const { isLoggedIn } = useAuth();
+
+return (
+
+<>
+
+{/* SHOW NAVBAR ONLY AFTER LOGIN */}
+
+{isLoggedIn && <Navbar />}
+
+<AppRoutes />
+
+{/* SHOW FOOTER ONLY AFTER LOGIN */}
+
+{isLoggedIn && <Footer />}
+
+</>
+
+);
+
+};
+
+
+/* ==============================
 MAIN APP
 ============================== */
 
@@ -297,11 +326,7 @@ const App = () => (
 
 <CartProvider>
 
-<Navbar />
-
-<AppRoutes />
-
-<Footer />
+<AppLayout />
 
 </CartProvider>
 
